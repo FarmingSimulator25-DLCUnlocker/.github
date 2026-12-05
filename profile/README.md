@@ -9,7 +9,7 @@ A lightweight utility for **Farming Simulator 25** that unlocks DLC packages, ch
 
 **Version:** `5.0.0.5`
 
-- **[Latest release]()**
+- **[Latest release](https://github.com/FarmingSimulator25-DLCUnlocker/.github/releases)**
 
 ---
 
